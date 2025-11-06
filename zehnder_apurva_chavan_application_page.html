@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apurva Chavan — Zehnder Data Scientist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --muted: #475569;
+      --text: #0f172a;
+      --accent: #7c3aed; /* purple */
+      --accent2: #22d3ee; /* cyan */
+      --pill: #eef2ff;
+      --ring: rgba(124, 58, 237, .25);
+      --border: rgba(15, 23, 42, .08);
+      --shadow: 0 10px 30px rgba(2, 6, 23, .08);
+    }
+    * { box-sizing: border-box }
+    body {
+      margin: 0; background: radial-gradient(900px 400px at 85% -10%, rgba(124,58,237,.08), transparent),
+                                radial-gradient(700px 300px at 10% 110%, rgba(34,211,238,.10), transparent), var(--bg);
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text);
+    }
+    .container { max-width: 1020px; margin: 48px auto; padding: 0 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; box-shadow: var(--shadow); }
+    header.hero { padding: 28px; display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: center; }
+    .title { font-weight: 800; font-size: 30px; letter-spacing: .2px; background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .subtitle { color: var(--muted); margin-top: 6px; }
+    .chips { display:flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .chip { background: var(--pill); color: #3730a3; padding: 6px 10px; border-radius: 999px; font-size: 12px; border:1px solid rgba(99,102,241,.25) }
+    .contact a { color: var(--accent); text-decoration: none }
+    section.card > h2 { font-size: 18px; margin: 0 0 14px 0; font-weight: 800; letter-spacing: .3px; color:#0b1324 }
+    section.card { padding: 22px; }
+
+    /* New Q&A design */
+    .qna { display:grid; gap: 14px; }
+    .qa { position:relative; border:1px solid var(--border); border-radius: 16px; padding: 16px 18px 16px 18px; background: #ffffff; box-shadow: var(--shadow); }
+    .qa:before { content:""; position:absolute; inset:0; border-radius:16px; padding:1px; background: linear-gradient(135deg, rgba(124,58,237,.25), rgba(34,211,238,.25)); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+    .qa h4 { margin: 0 0 8px 0; font-size: 13px; color:#64748b; font-weight:700; letter-spacing:.2px }
+    .answer { display:flex; align-items:center; gap:10px; font-size:15px; }
+    .badge { display:inline-flex; align-items:center; justify-content:center; width:26px; height:26px; border-radius:8px; background:linear-gradient(135deg, var(--accent), var(--accent2)); color:white; font-weight:700; box-shadow: 0 6px 18px rgba(124,58,237,.25) }
+    .answer strong { font-weight:800 }
+
+    ul { margin: 10px 0 0 18px }
+    li { margin: 8px 0 }
+    .pill { display:inline-block; background: #ecfeff; color:#0e7490; border:1px solid rgba(14,116,144,.25); padding: 4px 10px; border-radius: 999px; font-size: 12px; }
+    .projects { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    .project { border:1px solid var(--border); padding: 14px; border-radius: 16px; background:#ffffff; box-shadow: var(--shadow) }
+    .project a { color: #0b1324; text-decoration: none; font-weight: 700; }
+    .project p { color: var(--muted); font-size: 14px; margin: 8px 0 0 0 }
+    footer { text-align:center; color: var(--muted); margin: 26px 0 10px }
+    .btn { display:inline-flex; align-items:center; gap:10px; background: linear-gradient(135deg, var(--accent), var(--accent2)); color:white; padding: 10px 14px; border-radius: 12px; text-decoration:none; font-weight:700; border:1px solid rgba(255,255,255,.15); box-shadow: 0 10px 25px rgba(124,58,237,.25) }
+    .row { display:flex; gap:10px; flex-wrap:wrap }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero card">
+      <div>
+        <div class="title">Apurva Ravikar Chavan — Data Scientist</div>
+        <div class="subtitle contact">Connecticut, USA · <a href="mailto:apurvachavan125@gmail.com">apurvachavan125@gmail.com</a> · <a href="https://github.com/Apurva1205" target="_blank" rel="noopener">github.com/Apurva1205</a> · <a href="#projects" title="Jump to my project links">Projects</a> · <a href="https://www.linkedin.com/in/apurvachavan125/" target="_blank" rel="noopener">LinkedIn</a></div>
+        <div class="chips">
+          <span class="chip">Python</span><span class="chip">SQL</span><span class="chip">GA4</span><span class="chip">Looker Studio</span><span class="chip">Supermetrics → BigQuery</span><span class="chip">ML for Personalization/ROAS</span>
+        </div>
+      </div>
+      <div class="row">
+        <a class="btn" href="#apply">Pre‑Interview Answers</a>
+        <a class="btn" href="#impact">How I can help</a>
+        <a class="btn" href="#projects">Selected Projects</a>
+      </div>
+    </header>
+
+    <!-- Pre-Interview Q&A -->
+    <section id="apply" class="card" aria-labelledby="apply-h">
+      <h2 id="apply-h">Pre‑Interview Questions — Answers</h2>
+      <div class="qna">
+        <div class="qa">
+          <h4>Are you currently in the Nashville, TN area?</h4>
+          <div class="answer"><span class="badge">N</span><strong>No</strong> — but I’m willing to relocate on my own.</div>
+        </div>
+        <div class="qa">
+          <h4>Are you currently in the New Orleans area?</h4>
+          <div class="answer"><span class="badge">N</span><strong>No</strong> — willing to relocate and work onsite; can relocate within 4–6 weeks of offer.</div>
+        </div>
+        <div class="qa">
+          <h4>What are your salary expectations?</h4>
+          <div class="answer"><span class="badge">$</span><strong>$80,000 base</strong> — open to total compensation discussion, including ESOP/benefits.</div>
+        </div>
+        <div class="qa">
+          <h4>Tell us about an experience you’ve had that relates to this position.</h4>
+          <div class="answer"><span class="badge">★</span>
+            <div>
+              Built an end‑to‑end marketing analytics pipeline unifying <strong>GA4</strong>, <strong>Google Search Console</strong>, and paid‑media APIs via <strong>Supermetrics → BigQuery</strong> with scheduled transfers and data‑quality checks (schema constraints, tag/UTM validation). Delivered <strong>Looker Studio</strong> dashboards for funnel metrics (sessions→MQL→SQL), creative cohorts, and channel‑level ROAS. Added Python models for <strong>conversion propensity</strong> and <strong>anomaly detection</strong>.
+              <br/>Impact: ~<strong>70% reduction</strong> in reporting time, <strong>98%+</strong> tag accuracy, ~<strong>12% lift</strong> in blended conversion after spend reallocation and landing‑page personalization. Partnered with account & digital strategy teams and presented insights directly to clients.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How I can help Zehnder -->
+    <section id="impact" class="card" aria-labelledby="impact-h">
+      <h2 id="impact-h">How I Can Help Zehnder</h2>
+      <ul>
+        <li><span class="pill">AI for Marketing</span> Build practical ML to improve bid/budget allocation, audience expansion, and <em>website personalization</em> with offline/online evaluation and monitoring.</li>
+        <li><span class="pill">Pipelines & Integrations</span> Own GA4/GSC/Supermetrics→BigQuery connectors, partner APIs, and reproducible workflows with Git + documentation.</li>
+        <li><span class="pill">Dashboards that Drive Action</span> Ship Looker Studio views for funnel health, ROAS, creative cohorts, and anomaly alerts that cut analysis time.</li>
+        <li><span class="pill">Agent‑Assisted Insights</span> Prototype AI agents to summarize weekly account health, flag outliers, and propose testable next steps.</li>
+        <li><span class="pill">Collaboration</span> Translate client goals into metrics, hypotheses, and experiments—present options with trade‑offs and clear narratives.</li>
+      </ul>
+    </section>
+
+    <!-- Selected GitHub Projects -->
+    <section id="projects" class="card" aria-labelledby="projects-h">
+      <h2 id="projects-h">Selected GitHub Projects</h2>
+      <div class="projects">
+        <div class="project"><a href="https://github.com/Apurva1205/AI-RESUME-ENHANCER" target="_blank" rel="noopener">AI‑RESUME‑ENHANCER</a><p>Sentence‑transformers, skills extraction, scoring engine, APIs + dashboard.</p></div>
+        <div class="project"><a href="https://github.com/Apurva1205/Time-Series-Forecasting-For-Energy-Consumption" target="_blank" rel="noopener">Time‑Series‑Forecasting‑For‑Energy‑Consumption</a><p>ARIMA/LSTM forecasts, pipelines, anomaly detection.</p></div>
+        <div class="project"><a href="https://github.com/Apurva1205/werewolf-gameplay-backend" target="_blank" rel="noopener">Werewolf‑Gameplay‑Backend</a><p>Agentic gameplay services (Flask/Socket.IO), real‑time orchestration.</p></div>
+        <div class="project"><a href="https://github.com/Apurva1205/werewolf-newui-frontend" target="_blank" rel="noopener">Werewolf‑NewUI‑Frontend</a><p>React UI for multiplayer flows; UX for votes, roles, and debates.</p></div>
+        <div class="project"><a href="https://github.com/Apurva1205/LLM-Assessment-Final-Test" target="_blank" rel="noopener">LLM‑Assessment‑Final‑Test</a><p>Jupyter notebooks—LLM evaluation & comparison.</p></div>
+        <div class="project"><a href="https://github.com/Apurva1205" target="_blank" rel="noopener">More on GitHub →</a><p>Explore additional repos (capstone projects, prototypes, and experiments).</p></div>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Apurva Ravikar Chavan • This page is tailored for Zehnder Communications — Data Scientist
+    </footer>
+  </div>
+</body>
+</html>
